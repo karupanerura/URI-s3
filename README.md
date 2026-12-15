@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/URI-s3/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/URI-s3/actions)
 # NAME
 
 URI::s3 - s3 URI scheme
